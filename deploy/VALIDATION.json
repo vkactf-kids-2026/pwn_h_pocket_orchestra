@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-19",
+  "platform": "Linux x86-64 / WSL Ubuntu 24.04",
+  "status": "passed",
+  "checks": [
+    "elf_checks",
+    "distribution_checks",
+    "thermal_smoke",
+    "thermal_capacity",
+    "thermal_invalid",
+    "orchestra_demo",
+    "orchestra_arithmetic",
+    "orchestra_invalid",
+    "assembler_checks",
+    "seccomp_live",
+    "network_checks"
+  ],
+  "binary_sha256": {
+    "pwn_h_thermal_archive": "f37f7cbc1e440f97266f67f1f8739144281ad0823cc7fc94bdf3448ac201f529",
+    "pwn_h_pocket_orchestra": "3455a620283b74e01476485da23e923e06c3aa3ef92d070fe0b1b5f02cfda951"
+  },
+  "solutions_or_exploits_created": false,
+  "scope": "Functional, ELF, seccomp and real TCP checks with socat; no exploit/flag extraction tests.",
+  "docker": "Compose configuration validation performed separately; container runtime unavailable during validation."
+}
